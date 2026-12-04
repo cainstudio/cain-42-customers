@@ -1,0 +1,30 @@
+{
+  "schema": "cain42.customer-evidence-register.v1",
+  "generated_at": "2026-10-07",
+  "source": "operator attestation, recorded in-session",
+  "honesty_rule": "An entry is INDEPENDENTLY_VERIFIED only when a third party, or the customer's own witness, confirms it. Operator attestation is real evidence and is recorded here as such, but it is labelled OPERATOR_ATTESTED, never VERIFIED. No ARR, plan or date is invented; blank means not supplied yet.",
+  "customers": [
+    {
+      "id": "cust-001",
+      "count": 1,
+      "status": "OPERATOR_ATTESTED",
+      "independently_verified": false,
+      "attested_by": "project owner (operator)",
+      "attested_at": "2026-10-07",
+      "revenue_collected_usd": 96,
+      "plan": null,
+      "started": null,
+      "document_ref": null,
+      "witness_ref": null,
+      "evidence": [],
+      "note": "Operator states 1 paying customer and $96 collected. Revenue recorded as operator-attested. Add plan/started and a redacted document_ref (invoice, receipt, order or payment ID) to promote to DOCUMENTED; a customer-run customer_witness.py export promotes it to CORROBORATED. Revenue is reported exactly as the operator stated it, not rounded and not extrapolated to ARR."
+    }
+  ],
+  "corrections": [
+    {
+      "what": "Prior status artifacts (CAIN42_MASTER_STATUS.json COMMERCIAL_READINESS, E42 valuation files, CAIN42_CUSTOMER_REALITY_REPORT.md) recorded 'no customer evidence in the repository'.",
+      "why": "Those were repository-content observations, not a statement about the business. The operator states 1 paying customer exists.",
+      "action": "This register is the canonical place for customer evidence; the earlier 'no customers' wording in generated status files should be read as 'no customer evidence was in the repository at build time', not as a claim that none exists."
+    }
+  ]
+}

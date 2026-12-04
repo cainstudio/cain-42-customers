@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "customers",
+ "files": {
+  "CUSTOMER_EVIDENCE_REGISTER.json": "c34cff08f0fabdfd97f57567586b3d27b47844fb4a38b402688839a2775e1adf"
+ },
+ "count": 1
+}
